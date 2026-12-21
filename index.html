@@ -1807,7 +1807,7 @@ const BGM_TRACKS = [
   {id:'gymnopedie-no-1', title:'Gymnopédie No. 1（Satie）', file:'audio/bgm/gymnopedie-no-1.mp3', vol:0.28}
 ];
 /* 线上（http/https）BGM 同样走 jsDelivr CDN（github.io 太慢），本机 file:// 用相对路径 */
-const BGM_CDN = 'https://testingcf.jsdelivr.net/gh/HaoZi-1127/cet-workbench@main/audio/bgm/';
+const BGM_CDN = 'https://testingcf.jsdelivr.net/gh/HaoZi-1127/haavk-academy@main/audio/bgm/';
 function bgmFileUrl(file){
   const online = (location.protocol === 'http:' || location.protocol === 'https:');
   return online ? BGM_CDN + String(file).split('/').pop() : file;
@@ -1996,10 +1996,10 @@ const WORD_AUDIO = new Set(['abandon', 'abolish', 'abrupt', 'absorb', 'abstract'
    单词音频要 10 多秒才加载完，听起来就是“没声音” */
 /* 实测（本机浏览器）：testingcf 1.1s / gcore 2.1s / fastly 6.3s / cdn 12.3s，按这个顺序依次尝试 */
 const WORD_AUDIO_CDN = [
-  'https://testingcf.jsdelivr.net/gh/HaoZi-1127/cet-workbench@main/audio/us/',
-  'https://gcore.jsdelivr.net/gh/HaoZi-1127/cet-workbench@main/audio/us/',
-  'https://fastly.jsdelivr.net/gh/HaoZi-1127/cet-workbench@main/audio/us/',
-  'https://cdn.jsdelivr.net/gh/HaoZi-1127/cet-workbench@main/audio/us/'
+  'https://testingcf.jsdelivr.net/gh/HaoZi-1127/haavk-academy@19fb343a594f4618e184e2b53cd12d55610173c8/audio/us/',
+  'https://gcore.jsdelivr.net/gh/HaoZi-1127/haavk-academy@19fb343a594f4618e184e2b53cd12d55610173c8/audio/us/',
+  'https://fastly.jsdelivr.net/gh/HaoZi-1127/haavk-academy@19fb343a594f4618e184e2b53cd12d55610173c8/audio/us/',
+  'https://cdn.jsdelivr.net/gh/HaoZi-1127/haavk-academy@19fb343a594f4618e184e2b53cd12d55610173c8/audio/us/'
 ];
 function wordAudioCandidates(word){
   const f = encodeURIComponent(word) + '.mp3';
